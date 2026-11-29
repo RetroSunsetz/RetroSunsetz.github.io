@@ -692,7 +692,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
         </div>
         <div class="product-info">
           <h4>WOW Bundle<span class="bundle-badge">Best Value</span></h4>
-          <p class="product-tagline">Tire Shine, Wax Shampoo &amp; Rim Cleaner — all three essentials in one bundle. Save BD 1.50 vs buying separately.</p>
+          <p class="product-tagline">Tire Shine, Wax Shampoo &amp; Rim Cleaner: all three essentials in one bundle. Save BD 1.50 vs buying separately.</p>
           <div class="product-footer">
             <div class="product-price">BD 19.00</div>
             <button type="button" class="add-to-cart-cap" aria-label="Add WOW Bundle to cart">+<span class="qty-badge">0</span></button>
@@ -950,7 +950,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
     var ids = Object.keys(cart).filter(function(id){ return cart[id] > 0; });
     if(ids.length === 0) return;
     if(cartHasTbd()){
-      showCheckoutError('One or more items in your cart don\'t have a price yet — please remove them or contact us on WhatsApp instead.');
+      showCheckoutError('One or more items in your cart don\'t have a price yet. Please remove them or contact us on WhatsApp instead.');
       return;
     }
     saveCustomer();
