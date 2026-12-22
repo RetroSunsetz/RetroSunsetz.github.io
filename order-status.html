@@ -221,7 +221,11 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
     .then(function(data){
       if(data && data.status === 'CAPTURED'){
         heading.textContent = 'Payment confirmed!';
-        message.textContent = "We'll be in touch regarding your order shortly.";
+        if(data.giftCode){
+          message.innerHTML = 'Your gift code is <span class="order-ref">' + data.giftCode + '</span>. Share it with whoever you\'re gifting it to \u2014 valid for 3 months. We\'ll also be in touch regarding your order shortly.';
+        } else {
+          message.textContent = "We'll be in touch regarding your order shortly.";
+        }
       } else {
         heading.textContent = 'Payment not completed';
         message.innerHTML = "We don't see a completed payment for this order. If the amount was deducted from your wallet but you're seeing this message, please call us at <a href=\"tel:+97335678906\">35678906</a> with your order reference above and we'll sort it out. Otherwise, feel free to try again.";
