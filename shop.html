@@ -256,6 +256,7 @@ section[id]{scroll-margin-top:var(--header-h);}
 .product-tagline{
   max-height:0;opacity:0;overflow:hidden;
   color:#a9b8c9;font-size:var(--text-xs);line-height:1.5;max-width:240px;
+  text-align:left;
   transition:max-height .35s ease,opacity .3s ease,margin .3s ease;
 }
 @media (hover:hover){
@@ -482,6 +483,18 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
                 <stop offset="82%" stop-color="#eaf4fb" stop-opacity=".12"/>
                 <stop offset="100%" stop-color="#eaf4fb" stop-opacity=".38"/>
               </linearGradient>
+              <linearGradient id="tireLiquidGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fbfbf6" stop-opacity=".7"/>
+                <stop offset="100%" stop-color="#e2ded0" stop-opacity=".6"/>
+              </linearGradient>
+              <linearGradient id="waxLiquidGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f5908e" stop-opacity=".62"/>
+                <stop offset="100%" stop-color="#d85d5c" stop-opacity=".62"/>
+              </linearGradient>
+              <linearGradient id="rimLiquidGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8d7a54" stop-opacity=".5"/>
+                <stop offset="100%" stop-color="#453a24" stop-opacity=".72"/>
+              </linearGradient>
               <clipPath id="bottleClipTire"><rect x="140" y="96" width="150" height="330" rx="20"/></clipPath>
               <clipPath id="tireClipShineTire"><circle cx="95" cy="345" r="95"/></clipPath>
             </defs>
@@ -515,6 +528,8 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
               <rect x="183" y="62" width="64" height="12" rx="4" fill="#111316" stroke="#000" stroke-width="2"/>
               <path d="M183,74 L247,74 L290,96 L140,96 Z" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
               <rect x="140" y="96" width="150" height="330" rx="20" fill="url(#clearBottleGrad)" stroke="none"/>
+              <rect x="140" y="346" width="150" height="80" fill="url(#tireLiquidGrad)" clip-path="url(#bottleClipTire)"/>
+              <rect x="140" y="346" width="150" height="2.5" fill="rgba(255,255,255,.4)" clip-path="url(#bottleClipTire)"/>
               <rect x="152" y="112" width="13" height="278" fill="rgba(255,255,255,.22)" clip-path="url(#bottleClipTire)"/>
               <rect x="140" y="96" width="150" height="330" rx="20" fill="none" stroke="#000" stroke-width="3"/>
               <image href="images/wow-logo-cutout.webp" x="180" y="128" width="70" height="47" transform="rotate(-5 215 151)"/>
@@ -567,6 +582,8 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
               <rect x="118" y="62" width="64" height="12" rx="4" fill="#111316" stroke="#000" stroke-width="2"/>
               <path d="M118,74 L182,74 L225,96 L75,96 Z" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
               <rect x="75" y="96" width="150" height="330" rx="20" fill="url(#clearBottleGrad)" stroke="none"/>
+              <rect x="75" y="346" width="150" height="80" fill="url(#waxLiquidGrad)" clip-path="url(#bottleClipWax)"/>
+              <rect x="75" y="346" width="150" height="2.5" fill="rgba(255,255,255,.4)" clip-path="url(#bottleClipWax)"/>
               <rect x="87" y="112" width="13" height="278" fill="rgba(255,255,255,.22)" clip-path="url(#bottleClipWax)"/>
               <rect x="75" y="96" width="150" height="330" rx="20" fill="none" stroke="#000" stroke-width="3"/>
               <image href="images/wow-logo-cutout.webp" x="115" y="128" width="70" height="47" transform="rotate(-5 150 151)"/>
@@ -641,6 +658,8 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
               <rect x="53" y="62" width="64" height="12" rx="4" fill="#111316" stroke="#000" stroke-width="2"/>
               <path d="M53,74 L117,74 L160,96 L10,96 Z" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
               <rect x="10" y="96" width="150" height="330" rx="20" fill="url(#clearBottleGrad)" stroke="none"/>
+              <rect x="10" y="346" width="150" height="80" fill="url(#rimLiquidGrad)" clip-path="url(#bottleClipRim)"/>
+              <rect x="10" y="346" width="150" height="2.5" fill="rgba(255,255,255,.28)" clip-path="url(#bottleClipRim)"/>
               <rect x="22" y="112" width="13" height="278" fill="rgba(255,255,255,.22)" clip-path="url(#bottleClipRim)"/>
               <rect x="10" y="96" width="150" height="330" rx="20" fill="none" stroke="#000" stroke-width="3"/>
               <image href="images/wow-logo-cutout.webp" x="50" y="128" width="70" height="47" transform="rotate(-5 85 151)"/>
@@ -686,12 +705,18 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
       <div class="product-card bundle" data-id="wowbundle" data-name="WOW Bundle" data-price="19">
         <div class="product-stage">
           <svg class="product-illustration" viewBox="98 0 504 300" aria-hidden="true">
+            <defs>
+              <clipPath id="bundleClipTire"><rect x="158" y="138" width="110" height="130" rx="16"/></clipPath>
+              <clipPath id="bundleClipWax"><rect x="288" y="106" width="124" height="174" rx="18"/></clipPath>
+              <clipPath id="bundleClipRim"><rect x="432" y="138" width="110" height="130" rx="16"/></clipPath>
+            </defs>
             <ellipse cx="350" cy="280" rx="220" ry="14" fill="rgba(0,0,0,.28)"/>
 
             <g class="wow-bottle">
               <rect x="188" y="80" width="50" height="36" rx="5" fill="#1c1f22" stroke="#000" stroke-width="2"/>
               <path d="M188,116 L238,116 L268,138 L158,138 Z" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
               <rect x="158" y="138" width="110" height="130" rx="16" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="2.5"/>
+              <rect x="158" y="237" width="110" height="31" fill="url(#tireLiquidGrad)" clip-path="url(#bundleClipTire)"/>
               <rect x="174" y="150" width="10" height="100" fill="rgba(255,255,255,.22)"/>
               <image href="images/wow-logo-cutout.webp" x="184" y="172" width="58" height="39"/>
             </g>
@@ -700,6 +725,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
               <rect x="322" y="40" width="56" height="40" rx="6" fill="#1c1f22" stroke="#000" stroke-width="2"/>
               <path d="M322,80 L378,80 L412,106 L288,106 Z" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
               <rect x="288" y="106" width="124" height="174" rx="18" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="2.5"/>
+              <rect x="288" y="238" width="124" height="42" fill="url(#waxLiquidGrad)" clip-path="url(#bundleClipWax)"/>
               <rect x="308" y="120" width="11" height="136" fill="rgba(255,255,255,.22)"/>
               <image href="images/wow-logo-cutout.webp" x="315" y="150" width="70" height="47"/>
             </g>
@@ -708,6 +734,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
               <rect x="462" y="80" width="50" height="36" rx="5" fill="#1c1f22" stroke="#000" stroke-width="2"/>
               <path d="M462,116 L512,116 L542,138 L432,138 Z" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
               <rect x="432" y="138" width="110" height="130" rx="16" fill="url(#clearBottleGrad)" stroke="#000" stroke-width="2.5"/>
+              <rect x="432" y="237" width="110" height="31" fill="url(#rimLiquidGrad)" clip-path="url(#bundleClipRim)"/>
               <rect x="448" y="150" width="10" height="100" fill="rgba(255,255,255,.22)"/>
               <image href="images/wow-logo-cutout.webp" x="458" y="172" width="58" height="39"/>
             </g>
