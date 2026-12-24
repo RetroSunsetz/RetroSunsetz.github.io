@@ -661,6 +661,28 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
         </div>
       </div>
 
+      <div class="product-card mystery">
+        <div class="product-stage">
+          <svg class="product-illustration" viewBox="0 0 300 440" aria-hidden="true">
+            <path d="M105,130 L195,130 Q206,130 206,141 L206,168 L94,168 L94,141 Q94,130 105,130 Z" fill="#101317" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="60" y="168" width="180" height="222" rx="22" fill="#101317" stroke="#000" stroke-width="3"/>
+            <rect x="72" y="184" width="13" height="192" fill="rgba(255,255,255,.08)"/>
+            <rect x="60" y="338" width="180" height="10" fill="rgba(0,0,0,.35)"/>
+            <g transform="rotate(-16 150 260)">
+              <rect x="10" y="244" width="280" height="38" fill="#F9CC21" stroke="#000" stroke-width="3"/>
+              <text x="150" y="270" text-anchor="middle" font-family="Bangers,cursive" font-size="22" fill="#0D1B2A" letter-spacing="1">COMING SOON</text>
+            </g>
+          </svg>
+        </div>
+        <div class="product-info">
+          <h4>???</h4>
+          <p class="product-tagline">Something new is on the way.</p>
+          <div class="product-footer">
+            <span class="bundle-badge">Stay Tuned</span>
+          </div>
+        </div>
+      </div>
+
       <div class="product-card bundle" data-id="wowbundle" data-name="WOW Bundle" data-price="19">
         <div class="product-stage">
           <svg class="product-illustration" viewBox="98 0 504 300" aria-hidden="true">
@@ -882,6 +904,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
     products[id] = { name: card.dataset.name, price: tbd ? 0 : parsed, tbd: tbd };
 
     var addBtn = card.querySelector('.add-to-cart-cap');
+    if(!addBtn) return;
     addBtn.addEventListener('click', function(){
       cart[id] = (cart[id] || 0) + 1;
       saveCart();
@@ -895,6 +918,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
     document.querySelectorAll('.product-card').forEach(function(card){
       var id = card.dataset.id;
       var badge = card.querySelector('.qty-badge');
+      if(!badge) return;
       var qty = cart[id] || 0;
       badge.textContent = qty;
       badge.classList.toggle('show', qty > 0);
