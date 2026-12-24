@@ -279,6 +279,7 @@ section[id]{scroll-margin-top:var(--header-h);}
 .services{background-color:var(--navy-light);}
 .services-cta{text-align:center;margin-top:36px;}
 .services-sub{text-align:center;color:#a9b8c9;font-size:var(--text-sm);margin:-14px 0 20px;}
+.price-legend{text-align:center;color:#7d8da0;font-size:var(--text-xs);margin:-14px 0 20px;}
 
 /* interactive car explorer */
 .car-explorer{max-width:560px;margin:0 auto 4px;}
@@ -362,9 +363,8 @@ section[id]{scroll-margin-top:var(--header-h);}
 .tag-blue{color:var(--blue);}
 .tag-red{color:#ff8a80;}
 
-.list-heading{font-family:'Inter',sans-serif;font-weight:800;color:var(--white);font-size:var(--text-md);text-align:center;margin-bottom:2px;}
-.moto-split{display:flex;flex-direction:column;gap:26px;max-width:440px;margin:0 auto;}
-@media (min-width:640px){.moto-split{flex-direction:row;gap:36px;}.moto-split>div{flex:1;}}
+.li-right{display:flex;flex-direction:column;align-items:flex-end;gap:3px;}
+.price{font-family:'Inter',sans-serif;font-weight:800;font-size:var(--text-sm);color:var(--yellow);white-space:nowrap;}
 
 .badge{
   display:inline-block;
@@ -388,6 +388,8 @@ section[id]{scroll-margin-top:var(--header-h);}
   font-family:'Bangers',cursive;letter-spacing:1px;line-height:1.1;
   color:#fff;font-size:var(--text-2xl);
 }
+.banner-price{font-family:'Inter',sans-serif;font-weight:800;font-size:var(--text-lg);color:var(--yellow);margin-top:10px;}
+.banner-price small{display:block;font-weight:600;font-size:var(--text-2xs);color:#cfd8e3;letter-spacing:0;margin-top:3px;}
 
 /* ---------- Shop preview ---------- */
 .shop-preview{background-color:var(--navy);}
@@ -580,7 +582,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
         <div class="icon-badge"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 10.5L6 6.3A2 2 0 0 1 7.9 5h8.2a2 2 0 0 1 1.9 1.3l1.5 4.2H21a1 1 0 0 1 1 1v3.8a1 1 0 0 1-1 1h-.6a2.2 2.2 0 0 1-4.3.5H8a2.2 2.2 0 0 1-4.3-.5H3a1 1 0 0 1-1-1v-3.8a1 1 0 0 1 1-1h1.5z"/><circle cx="7" cy="17" r="1.4" fill="#0D1B2A"/><circle cx="17" cy="17" r="1.4" fill="#0D1B2A"/></svg></div>
         <div>
           <h3>Every Vehicle</h3>
-          <p>Cars, SUVs, motorbikes, jet skis: if it needs to shine, we detail it.</p>
+          <p>Cars, SUVs, and motorbikes: if it needs to shine, we detail it.</p>
         </div>
       </div>
     </div>
@@ -592,6 +594,7 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
   <div class="container">
     <h2 class="section-title">WHAT WE DO</h2>
     <p class="services-sub">Tap the car, or pick a part below.</p>
+    <p class="price-legend">Prices shown: Small / Medium / Large-SUV</p>
 
     <div class="car-explorer">
       <div class="car-stage">
@@ -661,18 +664,14 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l7.5 2.8v5.4c0 4.8-3.2 8.9-7.5 10.6C7.7 19.1 4.5 15 4.5 10.2V4.8L12 2z"/></svg>
         Combo &amp; Full Detail
       </button>
-      <button type="button" class="zone-btn" data-target="moto">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="19" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 17 L9 10 L15 10 L15 17 M9 10 L11 6 L16 6 M15 13 L19 13"/></svg>
-        Moto &amp; Jet Ski
-      </button>
     </div>
 
     <div class="service-panel is-active" data-panel="exterior">
       <ul class="service-list">
-        <li>Exterior Wash Detailed</li>
-        <li>1-Step Polish</li>
-        <li>2-Step Polish <span class="tag tag-blue">Smart Pick</span></li>
-        <li>3-Step Polish</li>
+        <li>Exterior Wash Detailed <span class="price">BD 4 / 5 / 6.5</span></li>
+        <li>1-Step Polish <span class="price">BD 7 / 8.5 / 10</span></li>
+        <li>2-Step Polish <span class="li-right"><span class="tag tag-blue">Smart Pick</span><span class="price">BD 13 / 16 / 20</span></span></li>
+        <li>3-Step Polish <span class="price">BD 50 / 60 / 70</span></li>
       </ul>
       <div class="premium-banner">
         <span class="corner tl" aria-hidden="true"></span>
@@ -681,52 +680,31 @@ footer .copy{margin-top:12px;font-size:var(--text-2xs);color:#9fb0c3;}
         <span class="corner br" aria-hidden="true"></span>
         <span class="badge badge-yellow">PREMIUM</span>
         <h3>Ceramic Coating Package</h3>
+        <p class="banner-price">BD 30 / 40 / 50<small>Includes 1-Step Polish</small></p>
       </div>
     </div>
 
     <div class="service-panel" data-panel="interior">
       <ul class="service-list">
-        <li>Interior Wash Detailed</li>
-        <li>Seats Spot Removal</li>
+        <li>Interior Wash Detailed <span class="price">BD 6 / 7 / 8</span></li>
+        <li>Seats Spot Removal <span class="price">BD 24.5</span></li>
       </ul>
     </div>
 
     <div class="service-panel" data-panel="addons">
       <ul class="service-list">
-        <li>Engine Bay</li>
-        <li>Headlight Restoration</li>
-        <li>Carpet Deep Cleaning</li>
-        <li>Pet Hair Removal</li>
+        <li>Engine Bay <span class="price">BD 5</span></li>
+        <li>Headlight Restoration <span class="price">BD 10</span></li>
+        <li>Carpet Deep Cleaning <span class="price">BD 3</span></li>
+        <li>Pet Hair Removal <span class="price">BD 3</span></li>
       </ul>
     </div>
 
     <div class="service-panel" data-panel="combo">
       <ul class="service-list">
-        <li>Deep Cleaning <span class="tag tag-blue">Best Value</span></li>
-        <li>Full Detail <span class="tag tag-red">Popular</span></li>
+        <li>Deep Cleaning <span class="li-right"><span class="tag tag-blue">Best Value</span><span class="price">BD 24.5</span></span></li>
+        <li>Full Detail <span class="li-right"><span class="tag tag-red">Popular</span><span class="price">BD 9.5 / 11.5 / 14</span></span></li>
       </ul>
-    </div>
-
-    <div class="service-panel" data-panel="moto">
-      <div class="moto-split">
-        <div>
-          <h4 class="list-heading">Motorbike Detailing</h4>
-          <ul class="service-list">
-            <li>Basic Wash</li>
-            <li>Full Detail</li>
-            <li>Engine Degreasing</li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="list-heading">Jet Ski Detailing</h4>
-          <ul class="service-list">
-            <li>Basic Wash</li>
-            <li>Full Detail</li>
-            <li>1-Step Polish</li>
-            <li>2-Step Polish</li>
-          </ul>
-        </div>
-      </div>
     </div>
 
     <div class="services-cta">
